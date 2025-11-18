@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/05d4143bbb134e649090c65933b9fccc/artifacts
+end_time: 1763480538209
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 05d4143bbb134e649090c65933b9fccc
+run_name: receptive-cow-554
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538163
+status: 3
+tags: []
+user_id: vardh

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/d93ccc95167547c4b712e5bd15c68557/artifacts
+end_time: 1763480541835
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: d93ccc95167547c4b712e5bd15c68557
+run_name: gifted-lamb-467
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480535531
+status: 3
+tags: []
+user_id: vardh

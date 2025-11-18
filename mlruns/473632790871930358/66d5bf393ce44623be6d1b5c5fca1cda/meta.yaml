@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/66d5bf393ce44623be6d1b5c5fca1cda/artifacts
+end_time: 1763480538376
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 66d5bf393ce44623be6d1b5c5fca1cda
+run_name: invincible-zebra-366
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538349
+status: 3
+tags: []
+user_id: vardh

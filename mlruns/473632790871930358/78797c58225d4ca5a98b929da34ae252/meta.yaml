@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/78797c58225d4ca5a98b929da34ae252/artifacts
+end_time: 1763480538277
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 78797c58225d4ca5a98b929da34ae252
+run_name: mercurial-bee-247
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538247
+status: 3
+tags: []
+user_id: vardh

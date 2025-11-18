@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/310b7ed4b183475f8264d549ce8adf19/artifacts
+end_time: 1763480538441
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 310b7ed4b183475f8264d549ce8adf19
+run_name: puzzled-finch-991
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538413
+status: 3
+tags: []
+user_id: vardh

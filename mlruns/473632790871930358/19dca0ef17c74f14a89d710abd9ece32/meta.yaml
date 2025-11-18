@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/19dca0ef17c74f14a89d710abd9ece32/artifacts
+end_time: 1763480538471
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 19dca0ef17c74f14a89d710abd9ece32
+run_name: clean-steed-789
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538444
+status: 3
+tags: []
+user_id: vardh

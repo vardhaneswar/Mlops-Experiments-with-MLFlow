@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/60703ec2d2414755b3d78297c90c816f/artifacts
+end_time: 1763480538410
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 60703ec2d2414755b3d78297c90c816f
+run_name: incongruous-owl-222
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538378
+status: 3
+tags: []
+user_id: vardh

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/38121632f6f54fcc9e3fed413d8c8eff/artifacts
+end_time: 1763480538578
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: 38121632f6f54fcc9e3fed413d8c8eff
+run_name: stately-ray-743
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538544
+status: 3
+tags: []
+user_id: vardh

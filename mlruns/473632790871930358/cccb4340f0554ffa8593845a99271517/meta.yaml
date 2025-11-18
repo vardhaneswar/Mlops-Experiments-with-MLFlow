@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/cccb4340f0554ffa8593845a99271517/artifacts
+end_time: 1763480538310
+entry_point_name: ''
+experiment_id: '473632790871930358'
+lifecycle_stage: active
+run_id: cccb4340f0554ffa8593845a99271517
+run_name: bemused-ape-502
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763480538281
+status: 3
+tags: []
+user_id: vardh

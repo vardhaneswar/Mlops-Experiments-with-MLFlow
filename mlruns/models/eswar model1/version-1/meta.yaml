@@ -1,0 +1,15 @@
+creation_timestamp: 1763481138832
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1763481138832
+model_id: m-d28440035f9741b588faa425f64c8474
+name: eswar model1
+run_id: d93ccc95167547c4b712e5bd15c68557
+run_link: ''
+source: models:/m-d28440035f9741b588faa425f64c8474
+status: READY
+status_message: null
+storage_location: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/473632790871930358/models/m-d28440035f9741b588faa425f64c8474/artifacts
+user_id: null
+version: 1
