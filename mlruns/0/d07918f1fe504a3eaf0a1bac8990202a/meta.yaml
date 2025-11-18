@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/0/d07918f1fe504a3eaf0a1bac8990202a/artifacts
+end_time: 1763476190528
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d07918f1fe504a3eaf0a1bac8990202a
+run_name: whimsical-mare-443
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763476185255
+status: 4
+tags: []
+user_id: vardh

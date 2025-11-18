@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/0/aca205dbf6854db2acfe6cad41eab0ee/artifacts
+end_time: 1763475510533
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: aca205dbf6854db2acfe6cad41eab0ee
+run_name: rumbling-doe-771
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763475500306
+status: 3
+tags: []
+user_id: vardh

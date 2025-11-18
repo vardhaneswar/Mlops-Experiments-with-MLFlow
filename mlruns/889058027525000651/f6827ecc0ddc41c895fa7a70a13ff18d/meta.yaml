@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/889058027525000651/f6827ecc0ddc41c895fa7a70a13ff18d/artifacts
+end_time: 1763476418429
+entry_point_name: ''
+experiment_id: '889058027525000651'
+lifecycle_stage: active
+run_id: f6827ecc0ddc41c895fa7a70a13ff18d
+run_name: polite-fawn-42
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763476409617
+status: 3
+tags: []
+user_id: vardh

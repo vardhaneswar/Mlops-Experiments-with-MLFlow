@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/889058027525000651/275b2b5114ba49ce9a343b153ca85899/artifacts
+end_time: 1763476600613
+entry_point_name: ''
+experiment_id: '889058027525000651'
+lifecycle_stage: active
+run_id: 275b2b5114ba49ce9a343b153ca85899
+run_name: nebulous-kit-239
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763476595215
+status: 3
+tags: []
+user_id: vardh

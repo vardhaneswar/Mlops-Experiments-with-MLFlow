@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS%20Vd/Mlops-Experiments-with-MLFlow/mlruns/0/e782dfe0434c4e5a9742bb9969403f98/artifacts
+end_time: 1763475792917
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e782dfe0434c4e5a9742bb9969403f98
+run_name: crawling-worm-202
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763475788123
+status: 3
+tags: []
+user_id: vardh
